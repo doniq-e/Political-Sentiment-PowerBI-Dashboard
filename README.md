@@ -1,8 +1,7 @@
 # Political Sentiment Power BI Dashboard
 A Power BI dashboard displaying the sentiment of a comment section of a YouTube video about U.S. President Donald Trump threatening 100% tariffs on Canada.
 
-<img width="774" height="434" alt="image" src="https://github.com/user-attachments/assets/513ffc64-22d4-4c92-8118-7026fa63a300" />
-
+<img width="773" height="433" alt="image" src="https://github.com/user-attachments/assets/4189eadf-19a5-4c34-bc92-f8f9efefc0c0" />
 
 
 ## Key Findings
