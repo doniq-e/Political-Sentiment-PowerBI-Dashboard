@@ -1,6 +1,9 @@
 # Political Sentiment Power BI Dashboard
 A Power BI dashboard displaying the sentiment of a comment section of a YouTube video about U.S. President Donald Trump threatening 100% tariffs on Canada.
 
+<img width="774" height="434" alt="image" src="https://github.com/user-attachments/assets/513ffc64-22d4-4c92-8118-7026fa63a300" />
+
+
 
 ## Key Findings
 - More subjective comments tend to have stronger polarity, both positive and negative. This suggests that opinion-based comments express more intense feelings than factual ones.
